@@ -53,4 +53,14 @@ Le code se présente de cette manière :
 On utilise l'interface `Serial` pour afficher des éléments à l'écran pour vérifier si on reçoit bien les données.
 Cependant l'interface `Serial0` est utilisée pour exploiter les broches RX/TX de l'ESP32C6. La lecture se fait donc sur `Serial0`.
 Avant d'effectuer une lecture, on vérifie avec `Serial0.available()>0` qu'il y a bien au moins un octet disponible à la lecture.
-On lit simplement l'octet avec `Serial0.read();` pour après l'afficher avec `Serial.print`
+On lit simplement l'octet avec `Serial0.read();` pour après l'afficher avec `Serial.print`.
+
+## Comment débugguer sur la carte électronique
+A l'aide d'un oscilloscope, on peut vérifier les trames d'envoi RS485 et également UART.
+On peut se brancher sur ses broches : 
+
+![image](https://github.com/user-attachments/assets/b09b0a4c-25a7-4559-8cb6-9b52cad55c01)
+
+Mais également celles-là :
+
+![image](https://github.com/user-attachments/assets/ef504d6c-47d3-4cca-8499-15145dcf019f)
