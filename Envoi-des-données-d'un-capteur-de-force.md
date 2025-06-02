@@ -27,4 +27,4 @@ En appuyant sur le capteur avec le pouce :
 
 ![image](https://github.com/user-attachments/assets/75a5c73f-ef93-4df2-b329-73bf132c29fa)
 
-On arrive à observer la valeur renvoyée par le capteur de force. On voit également le compteur qui s'incrémente, il n'y a d'ailleurs apparemment pas de perte de données pour l'instant.
+On arrive à observer la valeur renvoyée par le capteur de force. On voit également le compteur qui s'incrémente, il n'y a d'ailleurs apparemment pas de pertes de données pour l'instant.
