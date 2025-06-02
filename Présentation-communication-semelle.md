@@ -1,4 +1,5 @@
-Ce wiki a pour but de présenter la communication entre les microcontrolleurs, il est surtout dédié au RS485
+Ce wiki a pour but de présenter la communication entre les microcontrolleurs, il est surtout dédié au RS485.
+Attention : Il y a plusieurs pages à ce Wiki
 
 # Étude de la communication complète pour un seul patch
 La chaîne de communication est la suivante : 
