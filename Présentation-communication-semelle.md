@@ -36,6 +36,6 @@ On commence simplement avec la transmission d'un octet, par exemple le chiffre 5
 
 Voici la liste des capteurs avec la taille de leur données pour un seul patch : 
 1. 4 capteurs de force uniaxial FX29 (1 capteur = 2 octets, donc 8 octets)
-2. 1 IMU BMI323 (12 octets)
+2. 1 IMU BMI323 (Accéléromètre = 6 octets et gyroscope = 6 octets, donc 12 octets)
 3. 1 Baromètre BMP384 (3 octets)
 (Le magnétomètre n'est pas utilisé pour l'instant)
