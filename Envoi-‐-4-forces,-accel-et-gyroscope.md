@@ -27,7 +27,7 @@ Les données brutes sont maintenant stockées dans l'ensemble suivant :
 
 (Cela n'est que pour l'affichage, mais il sera supprimmé pour le code final)
 
-L'acquisition des données se fait maintenant de cette manière : 
+La récupération des données pour l'affichage se fait maintenant de cette manière : 
 
 ![image](https://github.com/user-attachments/assets/706425f1-8ce7-4a4a-9b29-3086d3116254)
 
