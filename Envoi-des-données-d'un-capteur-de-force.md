@@ -1,0 +1,13 @@
+## Transmission RS485 STM32 (voir envoi3Octets.ino)
+Notre trame (frame) fait maintenant 4 octets et se compose de cette manière : 
+* Octet 1 : Identifiant (ici 0x35)
+* Octet 2 : Compteur `frameCounter` qui s'incrémente à chaque envoi, permet d'observer s'il y a des pertes de données
+* Octet 3 : Octet de poids fort du capteur 1
+* Octet 4 : Octet de poids faible du capteur 1
+
+Attention : La ligne `uint8_t data_1[2], data_2[2], data_3[2], data_4[2];` prépare l'acquisition des données des 4 capteurs et non d'un seul, ici seul `data_1[2]` est exploité.
+
+L'acquisition des données se fait avec la ligne `int bytesRead_1 = I2CRead_new(0x28, data_1, data_2, data_3, data_4, sizeof(data_1));
+`.  
+Toutes les données brutes, même les données futures, sont stockées dans une "sous-trame" `data`, c'est avant l'envoi que chaque octet de `data` est inséré dans `frame` à partir du compteur `frameCounter`
+## Réception RS485 module de com (voir lecture3Octets)
