@@ -16,3 +16,11 @@ On utilise l'interface `Serial` pour afficher des éléments à l'écran pour v�
 Cependant l'interface `Serial0` est utilisée pour exploiter les broches RX/TX de l'ESP32C6. La lecture se fait donc sur `Serial0`.
 Avant d'effectuer une lecture, on vérifie avec `Serial0.available()>0` qu'il y a bien au moins un octet disponible à la lecture.
 On lit simplement l'octet avec `Serial0.read();` pour après l'afficher avec `Serial.print`.
+
+## Vérification à l'oscilloscope
+En se branchant à la pin RX de l'ESP32C6, j'obtiens la trame suivante : 
+
+![image](https://github.com/user-attachments/assets/d733ceea-27cd-4e57-ac49-d22e0de2599b)
+
+On lit le nombre binaire 0000 0101 soit 5 en décimal (pas de bit de parité), ainsi la trame arrive jusqu'à l'interface série de l'ESP32C6.
+Après avoir eu un problème où je n'arrivais pas à recevoir de données, ce test a permis de me faire réaliser que c'est un problème de code et non électronique, car la trame arrive bien jusqu'à l'ESP32C6. En changeant l'interface série utilisée, j'ai découvert qu'il faut utiliser l'interface `Serial0`
