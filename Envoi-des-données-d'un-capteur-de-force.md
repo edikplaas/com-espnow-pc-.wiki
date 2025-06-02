@@ -17,3 +17,10 @@ Pour afficher la valeur de la force sur 16 bits. On effectue ceci :
 ![image](https://github.com/user-attachments/assets/009982c5-c204-4e13-9a71-f8641bd83854)
 
 Cette méthode sera utilisée pour toutes les données futures qui sont établies sur 16 bits ou bien 32 bits.
+
+## Résultats 
+Sur le terminal de VSCode, on observe ceci : 
+
+![image](https://github.com/user-attachments/assets/150eab84-97ba-46b0-b90f-12d354433ac8)
+
+On arrive à observer la valeur renvoyée par le capteur de force. On voit également le compteur s'incrémenter, il n'y a dailleurs apparement pas de perte de données pour l'instant.
