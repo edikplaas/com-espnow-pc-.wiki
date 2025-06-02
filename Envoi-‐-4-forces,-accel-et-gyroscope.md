@@ -11,7 +11,7 @@ L'acquisition des valeurs gyroscopiques se fait de cette manière :
 
 ## Réception RS485 module de com (voir lectureData6CapAccGy)
 
-On vérifie maintenant qu'il y a au moins 17 octets disponibles à la lecture.
+On vérifie maintenant qu'il y a au moins 23 octets disponibles à la lecture.
 
 Attention : Précédemment, nous faisions des `Serial0.read()` consécutifs, cela rend le code moche et épais. On utilise maintenant `Serial.readBytes(rawData,21)` qui permet de lire N octets en une seule ligne. Ici rawData est un ensemble d'octets, sa taille est fixée à 21 (données des capteurs + compteur).
 
