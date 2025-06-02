@@ -45,5 +45,9 @@ Pour envoyer un octet depuis le STM32, il suffit d'effectuer `Serial.write(5);` 
 Si une trame (>1 octet) est envoyée, il est nécessaire de préciser dans le `Serial.write(5)` la taille de la trame.
 
 ## Réception RS485 module de com (voir lecture1Octet)
+Le code se présente de cette manière :
+![image](https://github.com/user-attachments/assets/501a0548-c6f4-4143-ac81-63e031eb14ea)
 On utilise l'interface `Serial` pour afficher des éléments à l'écran pour vérifier si on reçoit bien les données.
 Cependant l'interface `Serial0` est utilisée pour exploiter les broches RX/TX de l'ESP32C6. La lecture se fait donc sur `Serial0`.
+Avant d'effectuer une lecture, on vérifie avec `Serial0.available()>0` qu'il y a bien au moins un octet disponible à la lecture.
+On lit simplement l'octet avec `Serial0.read();` pour après l'afficher avec `Serial.print`
