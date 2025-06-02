@@ -12,7 +12,7 @@ L'acquisition des données se fait avec la ligne `int bytesRead_1 = I2CRead_new(
 Toutes les données brutes, même les données futures, sont stockées dans une "sous-trame" `data`, c'est avant l'envoi que chaque octet de `data` est inséré dans `frame` à partir du compteur `frameCounter`
 ## Réception RS485 module de com (voir lectureData1Capteur)
 Le principe reste le même, mais cette fois on vérifie qu'il y a au moins 4 octets disponibles à la lecture.
-Pour afficher la valeur de la force sur 16 bits. On effectue ceci : 
+Pour afficher la valeur de la force sur 16 bits, on effectue ceci : 
 
 ![image](https://github.com/user-attachments/assets/009982c5-c204-4e13-9a71-f8641bd83854)
 
@@ -23,4 +23,8 @@ Sur le terminal de VSCode, on observe ceci :
 
 ![image](https://github.com/user-attachments/assets/150eab84-97ba-46b0-b90f-12d354433ac8)
 
-On arrive à observer la valeur renvoyée par le capteur de force. On voit également le compteur s'incrémenter, il n'y a dailleurs apparement pas de perte de données pour l'instant.
+En appuyant sur le capteur avec le pouce : 
+
+![image](https://github.com/user-attachments/assets/75a5c73f-ef93-4df2-b329-73bf132c29fa)
+
+On arrive à observer la valeur renvoyée par le capteur de force. On voit également le compteur qui s'incrémente, il n'y a d'ailleurs apparemment pas de perte de données pour l'instant.
