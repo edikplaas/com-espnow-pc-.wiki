@@ -1,6 +1,6 @@
 Ce wiki a pour but de présenter la communication entre les microcontrolleurs, il est surtout dédié au RS485
 
-# Étude de la communication complète pour un seul patch.
+# Étude de la communication complète pour un seul patch
 La chaîne de communication est la suivante : 
 ![image](https://github.com/user-attachments/assets/a01998c3-16b6-47db-9119-0d26fa6ea18b)
 
