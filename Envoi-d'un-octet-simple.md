@@ -1,4 +1,3 @@
-# 1. Envoi d'un octet simple
 ## Transmission RS485 STM32 (voir envoi1Octet.ino)
 On commence simplement avec la transmission d'un seul octet, par exemple le chiffre 5.
 Le "loop" se présente de cette manière : 
