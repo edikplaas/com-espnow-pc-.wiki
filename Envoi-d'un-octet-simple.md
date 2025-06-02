@@ -24,3 +24,10 @@ En se branchant à la pin RX de l'ESP32C6, j'obtiens la trame suivante :
 
 On lit le nombre binaire `0000 0101` soit 5 en décimal (pas de bit de parité), ainsi la trame arrive jusqu'à l'interface série de l'ESP32C6.
 Après avoir eu un problème où je n'arrivais pas à recevoir de données, ce test a permis de me faire réaliser que c'est un problème de code et non électronique, car la trame arrive bien jusqu'à l'ESP32C6. En changeant l'interface série utilisée, j'ai découvert qu'il faut utiliser l'interface `Serial0`.
+
+## Résultats 
+Sur le terminal de VSCode, on observe ceci : 
+
+![image](https://github.com/user-attachments/assets/887a9118-a3f2-4104-96f0-623d67fabfed)
+
+On reçoit bien la donnée envoyée.
