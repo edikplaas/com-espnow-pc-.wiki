@@ -11,3 +11,9 @@ L'acquisition des données se fait avec la ligne `int bytesRead_1 = I2CRead_new(
 `.  
 Toutes les données brutes, même les données futures, sont stockées dans une "sous-trame" `data`, c'est avant l'envoi que chaque octet de `data` est inséré dans `frame` à partir du compteur `frameCounter`
 ## Réception RS485 module de com (voir lectureData1Capteur)
+Le principe reste le même, mais cette fois on vérifie qu'il y a au moins 4 octets disponibles à la lecture.
+Pour afficher la valeur de la force sur 16 bits. On effectue ceci : 
+
+![image](https://github.com/user-attachments/assets/009982c5-c204-4e13-9a71-f8641bd83854)
+
+Cette méthode sera utilisée pour toutes les données futures qui sont établies sur 16 bits ou bien 32 bits.
