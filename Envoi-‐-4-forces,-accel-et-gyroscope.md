@@ -1,6 +1,8 @@
 ## Transmission RS485 STM32 (voir envoiData6CapAccGy.ino)
 En plus des 4 capteurs de force et des 3 accélérations, on ajoute maintenant la partie gyroscope de l'IMU. Il y a donc en plus 6 octets (2 octets pour chaque axe).
+
 -> La sous-trame `data` a une taille de 20 octets.
+
 -> La trame `frame` a une taille de 23 octets.
 
 L'acquisition des valeurs gyroscopiques se fait de cette manière : 
