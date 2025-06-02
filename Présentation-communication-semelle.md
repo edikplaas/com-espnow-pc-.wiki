@@ -37,6 +37,11 @@ La chaîne de communication est la suivante :
 
 # Envoi d'un octet simple (voir envoi1Octet.ino et lecture1Octet)
 On commence simplement avec la transmission d'un seul octet, par exemple le chiffre 5.
+Le "loop" se présente de cette manière : 
+`     LL_GPIO_SetOutputPin(GPIOB,LL_GPIO_PIN_3); //DE : high, RE : low.
+     Serial.write(5);
+     Serial.flush();
+     LL_GPIO_ResetOutputPin(GPIOB,LL_GPIO_PIN_3); `
 Pour envoyer un octet depuis le STM32, il suffit d'effectuer Serial.write(5) suivi d'un Serial.flush().
 
 
