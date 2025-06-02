@@ -31,6 +31,7 @@ La chaîne de communication est la suivante :
 1. 4 capteurs de force uniaxial FX29 (1 capteur = 2 octets, donc 8 octets)
 2. 1 IMU BMI323 (Accéléromètre = 6 octets et gyroscope = 6 octets, donc 12 octets)
 3. 1 Baromètre BMP384 (3 octets)
+
 (Le magnétomètre n'est pas utilisé pour l'instant)
 
 
