@@ -35,8 +35,8 @@ La chaîne de communication est la suivante :
 (Le magnétomètre n'est pas utilisé pour l'instant)
 
 
-# Envoi d'un octet simple (voir envoi1Octet.ino et lecture1Octet)
-## Transmission RS485 STM32
+# 1. Envoi d'un octet simple
+## Transmission RS485 STM32 (voir envoi1Octet.ino)
 On commence simplement avec la transmission d'un seul octet, par exemple le chiffre 5.
 Le "loop" se présente de cette manière : 
 ![image](https://github.com/user-attachments/assets/59d36968-fe13-4e54-8425-041e3685f4bc)
@@ -44,4 +44,6 @@ La première ligne `LL_GPIO_SetOutputPin(GPIOB,LL_GPIO_PIN_3);` et la dernière 
 Pour envoyer un octet depuis le STM32, il suffit d'effectuer `Serial.write(5);` suivi d'un `Serial.flush();`.
 Si une trame (>1 octet) est envoyée, il est nécessaire de préciser dans le `Serial.write(5)` la taille de la trame.
 
-## Réception RS485 module de com
+## Réception RS485 module de com (voir lecture1Octet)
+On utilise l'interface `Serial` pour afficher des éléments à l'écran pour vérifier si on reçoit bien les données.
+Cependant l'interface `Serial0` est utilisée pour exploiter les broches RX/TX de l'ESP32C6. La lecture se fait donc sur `Serial0`.
