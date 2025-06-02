@@ -2,7 +2,7 @@ Ce wiki a pour but de présenter la communication entre les microcontrolleurs, i
 
 On étudie la communication complète pour un seul patch.
 La chaîne de communication est la suivante : 
-![chaineDeCom](https://github.com/user-attachments/assets/ebcd262e-452a-453d-9f1f-6874baebd83e)
+![image](https://github.com/user-attachments/assets/03bcd04e-16cb-4fd3-a68e-6d4c5b95a49e)
 
 Il y a donc en tout 3 microcontrôleurs à programmer :
 1. Le STM32 du patch : Il récupère les données de tous les capteurs pour les envoyer en une seule trame
