@@ -12,7 +12,6 @@ Il y a donc en tout 3 microcontrôleurs à programmer :
 Arborescence et explication des fichiers : 
 * TRANSMISSION RS485 STM32 -> Regroupement des fichiers pour la programmation du STM32 du patch
 ** test
-* * test
 
 On commence simplement avec la transmission d'un octet, par exemple le chiffre 5.
 
