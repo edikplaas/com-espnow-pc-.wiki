@@ -35,5 +35,3 @@ Avec le circuit posé "à l'envers" à plat sur la table :
 ![image](https://github.com/user-attachments/assets/189a8543-40ac-4960-aea3-e4be9374eb73)
 
 Nous avons bien environ -4096 sur l'accélération Z et environ 0 sur les autres.
-
-On observe donc bien les valeurs des 4 capteurs de force, le compteur montre également qu'il n'y a pas de pertes.
