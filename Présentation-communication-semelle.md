@@ -9,10 +9,8 @@ Il y a donc en tout 3 microcontrôleurs à programmer :
 2. Le ESP32C6 du module de com : Il récupère toute la trame transmise pour l'envoyer à distance via le protocole ESP-NOW
 3. Le ESP32C6 de la réception : Il récupère la trame transmise en ESP-NOW pour l'envoyer en UART vers le PC
 
-
-
-
-
+Arborescence et explication des fichiers : 
+> test
 
 On commence simplement avec la transmission d'un octet, par exemple le chiffre 5.
 
