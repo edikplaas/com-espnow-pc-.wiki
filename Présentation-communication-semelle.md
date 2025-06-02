@@ -10,7 +10,9 @@ Il y a donc en tout 3 microcontrôleurs à programmer :
 3. Le ESP32C6 de la réception : Il récupère la trame transmise en ESP-NOW pour l'envoyer en UART vers le PC
 
 Arborescence et explication des fichiers : 
-> test
+* TRANSMISSION RS485 STM32 -> Regroupement des fichiers pour la programmation du STM32 du patch
+** test
+* * test
 
 On commence simplement avec la transmission d'un octet, par exemple le chiffre 5.
 
