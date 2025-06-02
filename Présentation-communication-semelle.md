@@ -9,15 +9,23 @@ Il y a donc en tout 3 microcontrôleurs à programmer :
 2. Le ESP32C6 du module de com : Il récupère toute la trame transmise pour l'envoyer à distance via le protocole ESP-NOW
 3. Le ESP32C6 de la réception : Il récupère la trame transmise en ESP-NOW pour l'envoyer en UART vers le PC
 
-# Arborescence et explication des fichiers : 
+# Arborescence et explication des fichiers
 * TRANSMISSION RS485 STM32 -> Regroupement des fichiers pour la programmation du STM32 du patch
-* * envoi1Octet -> Code pour l'envoi d'un octet simple
-* * envoi3Octets -> Code pour l'envoi de 3 octets
-* * envoiData1Capteur -> Code pour l'envoi des données d'un capteur de force
-* * envoiData4Capteurs -> Code pour l'envoi des données des 4 capteurs de force
-* * envoiData5CapAcc -> Code pour l'envoi des données 4 capteurs de force + l'accéléromètre
-* * envoiData6CapAccGy -> Code pour l'envoi des données 4 capteurs de force + l'accéléromètre + gyroscope
-* * envoiData7CapAccGyBaro -> Code "final" pour l'envoi des données 4 capteurs de force + l'accéléromètre + gyroscope + baromètre
+* * envoi1Octet -> Code pour l'envoi RS485 d'un octet simple
+* * envoi3Octets -> Code pour l'envoi RS485 de 3 octets
+* * envoiData1Capteur -> Code pour l'envoi RS485 des données d'un capteur de force
+* * envoiData4Capteurs -> Code pour l'envoi RS485 des données des 4 capteurs de force
+* * envoiData5CapAcc -> Code pour l'envoi RS485 des données 4 capteurs de force + l'accéléromètre
+* * envoiData6CapAccGy -> Code pour l'envoi RS485 des données 4 capteurs de force + l'accéléromètre + gyroscope
+* * envoiData7CapAccGyBaro -> Code "final" pour l'envoi RS485 des données 4 capteurs de force + l'accéléromètre + gyroscope + baromètre
+* LECTURE RS485 MODULE COM -> Regroupement des fichiers pour la programmation de l'ESP32C6 du module de com
+* * lecture1Octet -> Code pour la réception RS485 d'un octet simple
+* * lecture3Octets -> Code pour la réception RS485 de 3 octets
+* * lectureData1Capteur -> Code pour la réception RS485 des données d'un capteur de force
+* * lectureData4Capteurs -> Code pour la réception RS485 des données des 4 capteurs de force
+* * lectureData5CapAcc -> Code pour la réception RS485 des données 4 capteurs de force + l'accéléromètre
+* * lectureData6CapAccGy -> Code pour la réception RS485 des données 4 capteurs de force + l'accéléromètre + gyroscope
+* * lectureData7CapAccGyBaro -> Code pour la réception RS485 des données 4 capteurs de force + l'accéléromètre + gyroscope + baromètre
 
 
 
