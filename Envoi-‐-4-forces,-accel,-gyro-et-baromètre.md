@@ -7,7 +7,7 @@ En plus des 4 capteurs de force et de l'IMU, on ajoute maintenant le baromètre.
 
 L'acquisition de la pression atmosphérique se fait de cette manière : 
 
-![image](https://github.com/user-attachments/assets/f88f42f2-222d-4e1d-affb-2d3a5aa4d2a5)
+![image](https://github.com/user-attachments/assets/88337902-0fe1-496d-93ad-46aa9620cf94)
 
 ## Réception RS485 module de com (voir lectureData7CapAccGyBaro)
 
@@ -19,9 +19,9 @@ La récupération de la pression atmosphérique pour l'affichage se fait mainten
 ![image](https://github.com/user-attachments/assets/12a31c0b-b386-4105-bc4a-66df7237c130)
 
 ## Résultats 
-Sur le terminal de VSCode, avec le patch posé sur le sol on observe ceci : 
+Sur le terminal de VSCode, on observe ceci : 
 
-![image](https://github.com/user-attachments/assets/315a1701-8cd5-4507-860b-2176d81cacf9)
+![image](https://github.com/user-attachments/assets/21a60efd-d00d-402a-ae4d-33e7b35cdfda)
 
-La valeur brute renvoyée par le baromètre en environ 49500.
-
+La valeur brute renvoyée par le baromètre est d'environ 7056896.
+Après des tests avec un code qui fournit la pression calculée à partir de la valeur brute, 7056896 avec une température de 25°C correspond à environ 1060hPa selon le programme.
