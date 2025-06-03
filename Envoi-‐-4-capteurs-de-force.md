@@ -5,7 +5,9 @@ Ainsi, chaque patch (en tout 8) aura sa "clé" qui sera une paire de 2 octets pr
 Pour cet exemple, le premier identifiant vaut 0x35 et le deuxième vaut 0x40.
 
 Cette fois, on envoie les données des 4 capteurs de forces : il y a donc en tout 3 + 2*4 = 11 octets à envoyer.
+
 -> La sous-trame `data` a une taille de 8 octets
+
 -> La trame `frame` a une taille de 11 octets
 
 L'acquisition des données reste la même.
