@@ -1,6 +1,8 @@
 ## Transmission RS485 STM32 (voir envoiData5CapAcc.ino)
 En plus des 4 capteurs de force, on ajoute maintenant la partie accéléromètre de l'IMU. Il y a donc en plus 6 octets (2 octets pour chaque accélération)
+
 -> La sous-trame `data` a une taille de 14 octets
+
 -> La trame `frame` a une taille de 17 octets
 
 L'acquisition des accélérations brutes se fait de cette manière : 
